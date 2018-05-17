@@ -18,6 +18,7 @@ public class RealSubject implements Subject   {
     System.out.println( "call doSomething()" );   
   }   
 }
+
 //代理类（静态代理）
 public class SubjectProxy implements Subject{
   //被代理的实例
@@ -28,6 +29,8 @@ public class SubjectProxy implements Subject{
      subimpl.doSomething();
   }
 }
+
+
 //测试
 public class TestProxy {
    public static void main(String args[]){
@@ -40,40 +43,40 @@ public class TestProxy {
 
 
 下面来看动态代理
-import java.lang.reflect.InvocationHandler;  
-import java.lang.reflect.Method;  
-import java.lang.reflect.Proxy;  
-/*
- *  动态代理类
- */
-public class ProxyHandler implements InvocationHandler{
-    //被代理的对象
-    private Object tar;
-    //绑定委托对象，并返回代理类
-    public Object test(Object tar){
-        this.tar = tar;
-        //绑定该类实现的所有接口，**取得代理类 ** , （运用反射机制动态创建而成）
-        return Proxy.newProxyInstance(tar.getClass().getClassLoader(),
-                                      tar.getClass().getInterfaces(),
-                                      this);
-    }    
+> import java.lang.reflect.InvocationHandler;  
+> import java.lang.reflect.Method;  
+> import java.lang.reflect.Proxy;  
+> /*
+>  *  动态代理类
+>  */
+> public class ProxyHandler implements InvocationHandler{
+>     //被代理的对象
+>     private Object tar;
+>     //绑定委托对象，并返回代理类
+>     public Object test(Object tar){
+>         this.tar = tar;
+>         //绑定该类实现的所有接口，**取得代理类 ** , （运用反射机制动态创建而成）
+>         return Proxy.newProxyInstance(tar.getClass().getClassLoader(),
+>                                       tar.getClass().getInterfaces(),
+>                                       this);
+>     }    
 
-    public Object invoke(Object proxy , Method method , Object[] args)throws Throwable{
-        Object result = null;
-        //这里就可以进行所谓的AOP编程了
-        //在调用具体函数方法前，执行功能处理
-        result = method.invoke(tar,args);
-        //在调用具体函数方法后，执行功能处理
-        return result;
-    }
-}
+>     public Object invoke(Object proxy , Method method , Object[] args)throws Throwable{
+>         Object result = null;
+>         //这里就可以进行所谓的AOP编程了
+>         //在调用具体函数方法前，执行功能处理
+>         result = method.invoke(tar,args);
+>         //在调用具体函数方法后，执行功能处理
+>         return result;
+>     }
+> }
 
-//测试
-public class TestProxy{
-    public static void main(String args[]){
-           ProxyHandler proxy = new ProxyHandler();
-           //绑定该类实现的所有接口
-           Subject sub = (Subject) proxy.test(new RealSubject());
-           sub.doSomething();
-    }
-}
+> //测试
+> public class TestProxy{
+>     public static void main(String args[]){
+>            ProxyHandler proxy = new ProxyHandler();
+>            //绑定该类实现的所有接口
+>            Subject sub = (Subject) proxy.test(new RealSubject());
+>            sub.doSomething();
+>     }
+> }
