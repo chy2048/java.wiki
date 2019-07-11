@@ -4,7 +4,7 @@
 >>b.利用Redis持久化机制保存的数据尽快恢复缓存
 2. 缓存穿透(大量恶意的查询缓存中不存在的key的请求)
 >>a.可以用布隆过滤器
-* redis的list结构相关的操作
+* **redis的list结构相关的操作**
 >>Lpush——先进后出，在列表头部插入元素 <br/>
 >>Rpush——先进先出，在列表的尾部插入元素 <br/>
 >>Lrange——出栈，根据索引，获取列表元素 <br/>
@@ -15,7 +15,13 @@
 >>链表中间元素操作，效率比较低<br/>
 >>pop之后，元素就不在list里面了<br/>
 * **redis的数据结构有哪些，底层是如何实现的**
-
+1. string：字符串
+>>动态字符串SDS（simple dynamic string）<br/>
+>>https://blog.csdn.net/Future_LL/article/details/88525004
+2. list：列表
+3. hash：散列表
+4. set：无序集合
+5. zset：有序集合
 * **redis的持久化方式有哪些，分别有什么优缺点**
 
 * **redis的过期策略和内存淘汰策略**
