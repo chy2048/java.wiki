@@ -22,7 +22,9 @@
 3. hash：散列表
 >>![字典](https://github.com/chy2048/java/blob/master/images/redis_hash.png)
 4. set：无序集合
+>>
 5. zset：有序集合
+>>![跳跃表](https://github.com/chy2048/java/blob/master/images/redis_zset.png)
 * **redis的持久化方式有哪些，分别有什么优缺点**
 
 * **redis的过期策略和内存淘汰策略**
