@@ -21,6 +21,7 @@
 1. 推荐系统
 - **公共组件**
 1. redis
+>[redis问题以及答疑](https://github.com/chy2048/java/wiki/redis%E9%97%AE%E9%A2%98%E4%BB%A5%E5%8F%8A%E7%AD%94%E7%96%91)
 1. kafka/MQ
 1. mongo
 
