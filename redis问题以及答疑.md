@@ -17,7 +17,7 @@
 * **redis的数据结构有哪些，底层是如何实现的**
 1. string：字符串
 >>动态字符串SDS（simple dynamic string）<br/>
->>https://blog.csdn.net/Future_LL/article/details/88525004
+>>
 2. list：列表
 3. hash：散列表
 4. set：无序集合
