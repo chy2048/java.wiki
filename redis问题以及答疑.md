@@ -22,7 +22,10 @@
 3. hash：散列表
 >>![字典](https://github.com/chy2048/java/blob/master/images/redis_hash.png)
 4. set：无序集合
->>
+>>底层使用了intset和hashtable两种数据结构存储，intset是数组，hashtable是张哈希表（key为set的值，value为null）数据结构和字典类型一样<br/>
+>>set的底层存储intset和hashtable是存在编码转换的，使用intset存储必须满足下面两个条件，否则使用hashtable，条件如下：<br/>
+>>>a.结合对象保存的所有元素都是整数值<br/>
+>>>b.集合对象保存的元素数量不超过512个<br/>
 5. zset：有序集合
 >>![跳跃表](https://github.com/chy2048/java/blob/master/images/redis_zset.png)
 * **redis的持久化方式有哪些，分别有什么优缺点**
