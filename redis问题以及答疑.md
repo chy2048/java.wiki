@@ -16,9 +16,9 @@
 >>pop之后，元素就不在list里面了<br/>
 * **redis的数据结构有哪些，底层是如何实现的**
 1. string：字符串<br/>
-![简单动态字符串SDS **simple dynamic string**](https://github.com/chy2048/java/blob/master/images/redis_string.png)
-
+>>![简单动态字符串SDS **simple dynamic string**](https://github.com/chy2048/java/blob/master/images/redis_string.png)
 2. list：列表
+>>![双向链表](https://github.com/chy2048/java/blob/master/images/redis_list.png)
 3. hash：散列表
 4. set：无序集合
 5. zset：有序集合
