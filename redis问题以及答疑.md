@@ -20,6 +20,7 @@
 2. list：列表
 >>![双向链表](https://github.com/chy2048/java/blob/master/images/redis_list.png)
 3. hash：散列表
+>>![字典](https://github.com/chy2048/java/blob/master/images/redis_hash.png)
 4. set：无序集合
 5. zset：有序集合
 * **redis的持久化方式有哪些，分别有什么优缺点**
