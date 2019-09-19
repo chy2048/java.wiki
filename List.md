@@ -20,8 +20,8 @@
 >- [ ] elasticsearch核心技术于实战看完
 - **项目**
 1. 日志综合管理系统  
-统一公司的日志接入规范，牵头对日志采集链路进行综合整治，实现日志自动化采集和监控。
-所用的组件及技术：filebeat/kafka/flume/zookeeper/hdfs/elasticsearch等
+统一公司的日志接入规范，牵头对日志采集进行综合整治，打通各业务线日志到hadoop集群的链路，并开发管理后台，实现日志自动化采集和监控。
+所用的组件及技术：filebeat/kafka/flume/zookeeper/hdfs/elasticsearch/springboot等。
 1. 云存储项目  
 负责云存储项目初版的开发，主要工作内容：  
 基于springboot和hbase实现用户数据存储服务，为同花顺手机端和pc端提供文件上传和下载功能和历史数据还原功能。负责解决系统瓶颈，优化了hbase集群以及系统架构，把系统的qps上限从8k提高到了3w，抗住了股市万亿交易量时期的请求洪峰。
