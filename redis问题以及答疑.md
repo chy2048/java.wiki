@@ -66,7 +66,7 @@ volatile-lru：在设置了过期时间的键空间中，优先移除最近未�
 allkeys-random：在主键空间中，随机移除某个key  
 volatile-random：在设置了过期时间的键空间中，随机移除某个key  
 volatile-ttl：在设置了过期时间的键空间中，具有更早过期时间的key优先移除  
-* **讲讲mecached，它和redis的内存管理的区别**
+* **讲讲memcached，它和redis的内存管理的区别**
 
 * **有哪些redis的优化**
 
