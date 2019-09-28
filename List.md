@@ -3,12 +3,32 @@
 ***
 - **java基础**
 1. JVM/GC
->- [x] java核心36讲刷完
->- [ ] 深入拆解java虚拟机看完
+- [x] java核心36讲刷完
+- [ ] 深入拆解java虚拟机看完
 1. 并发
->- [ ] java并发编程看完
+- [ ] java并发编程看完  
+
+对线程安全的理解  
+线程安全性，主要从原子性、可见性、有序性三个方面  
+原子性部分， atomic包下相关类、CAS原理、Unsafe类、synchronized关键字等的使用及注意事项 可见性部分，主要介绍的是volatile关键字的规则和使用，及synchronized关键字的可见性   
+有序性部分，则重点讲解了happens-before原则  
+
+AQS模型设计及相关同步组件的原理和使用  
+具体包括：CountDownLatch、Semaphore、CyclicBarrier、ReentrantLock与锁、Condition等。  
+乐观锁和悲观锁的区别是什么，在java中如何实现。  
+java中还有哪些锁  
+如何实现线程同步  
+  
+线程池  
+new Thread弊端、线程池的好处、ThreadPoolExecutor详细介绍、配置。  
+  
+源码  
+HashMap是线程安全的吗？为什么  
+ConcrrentHashMap和HashMap的区别是什么？  
+jdk1.8对ConcurrentHashMap做了哪些优化？为什么这样做  
 1. IO
->- [x] 通过网上资料补充知识盲点  
+- [x] 通过网上资料补充知识盲点  
+
 java有哪些io类型，有什么区别  
 BIO：同步阻塞式IO，就是传统IO，面向字节流。  
 NIO：同步非阻塞式IO，客户端和服务器端通过Channel通讯，实现了多路复用，面向缓冲。  
